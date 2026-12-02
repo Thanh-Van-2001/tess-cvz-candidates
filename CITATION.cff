@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these candidates or this code, please cite this repository."
+title: "Small-planet candidates from seven years of TESS QLP photometry in the southern continuous viewing zone"
+type: software
+version: "1.0"
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/Thanh-Van-2001/tess-cvz-candidates"
+authors:
+  - family-names: Nguyen
+    given-names: Thanh Van
+    affiliation: "Tsinghua Shenzhen International Graduate School, Tsinghua University"
+keywords: [TESS, exoplanets, transit search, planet candidates]

@@ -1,0 +1,8 @@
+TIC dwarfs Tmag 8.5-12.5, R<1.5, within ~18 deg of ecliptic poles                85848
+  with >=15 QLP sectors                                                          68332
+  with >=25 QLP sectors and data from Year 7+ (sector>=87)                       23026
+  not a TOI / CTOI / TESS-EB host                                                22766
+  outside LMC (8 deg) / SMC (4 deg)                                              15705
+  contratio<0.25, 3000<Teff<6500 K, not a TIC duplicate                          12812
+  FFI-only (never a SPOC 2-min target in S1-S56)                                 9201
+  selected top 2400 by sensitivity score                                         2400

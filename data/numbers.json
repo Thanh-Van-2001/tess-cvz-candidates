@@ -1,0 +1,138 @@
+{
+ "selection": [
+  [
+   "TIC dwarfs Tmag 8.5-12.5, R<1.5, within ~18 deg of ecliptic poles",
+   85848
+  ],
+  [
+   "with >=15 QLP sectors",
+   68332
+  ],
+  [
+   "with >=25 QLP sectors and data from Year 7+ (sector>=87)",
+   23026
+  ],
+  [
+   "not a TOI / CTOI / TESS-EB host",
+   22766
+  ],
+  [
+   "outside LMC (8 deg) / SMC (4 deg)",
+   15705
+  ],
+  [
+   "contratio<0.25, 3000<Teff<6500 K, not a TIC duplicate",
+   12812
+  ],
+  [
+   "FFI-only (never a SPOC 2-min target in S1-S56)",
+   9201
+  ],
+  [
+   "selected top 2400 by sensitivity score",
+   2400
+  ]
+ ],
+ "n_toi_rows": 8175,
+ "n_toi_tic": 7835,
+ "n_ctoi_rows": 5139,
+ "n_ctoi_tic": 4936,
+ "n_eb_incat": 4584,
+ "n_targets": 2400,
+ "tmag_min": 9.1291,
+ "tmag_max": 12.5,
+ "tmag_med": 11.9619,
+ "teff_min": 3369.0,
+ "teff_max": 6485.0,
+ "rad_min": 0.41035,
+ "rad_max": 1.4806,
+ "rad_med": 0.8381190000000001,
+ "nsec_min": 25,
+ "nsec_max": 45,
+ "nsec_med": 41.0,
+ "last_sector_max": 98,
+ "dec_min": -80.2579037556441,
+ "dec_max": -52.9587104378342,
+ "funnel": [
+  [
+   "stars with light curves processed",
+   2400
+  ],
+  [
+   "stars searched (enough data)",
+   2400
+  ],
+  [
+   "stars skipped (empty/short/error)",
+   0
+  ],
+  [
+   "BLS peaks with SDE>=9 rejected as single-event dominated (masked, search continued)",
+   4339
+  ],
+  [
+   "signals with SDE>=9 and >=3 transits returned (<=3 per star)",
+   4132
+  ],
+  [
+   "1. SDE>=9.0 & SNR_red>=7.3",
+   1944
+  ],
+  [
+   "2. >=3 transits with data, no event >50% of SNR^2 (60% if <=4 events), >=60% events positive",
+   1160
+  ],
+  [
+   "3. not a systematic (period clustering, coincident events, 13.7/27.4/1 d, gap-dominated)",
+   915
+  ],
+  [
+   "4. odd/even<3sig, no secondary, Rp<2RJ, not V-shaped EB, duration<=1.6x max",
+   456
+  ],
+  [
+   "5. depth stable across apertures, no centroid shift >4 sig",
+   282
+  ],
+  [
+   "6. not matching a TOI/CTOI/EB by TIC or by period within 3'",
+   282
+  ]
+ ],
+ "n_searched": 2400,
+ "baseline_med_d": 2720.198424509734,
+ "nper_med": 215842.0,
+ "npts_med": 107683.5,
+ "runtime_med_s": 47.11470019817352,
+ "grades": {
+  "C": 189,
+  "B": 63,
+  "?": 23,
+  "A": 7
+ },
+ "n_vetted": 282,
+ "n_spoc5_consistent": 28,
+ "n_gradeB_spoc5": 21,
+ "calib": [
+  {
+   "name": "TOI700b",
+   "offset_from_target_arcsec": 9.776539396412254,
+   "offset_sigma_boot": 0.463503680415917,
+   "sigma_chi2_target": 4.581627794124195
+  },
+  {
+   "name": "TOI700c",
+   "offset_from_target_arcsec": 1.209484909971,
+   "offset_sigma_boot": 1.4837478014449847,
+   "sigma_chi2_target": 2.309441251505265
+  },
+  {
+   "name": "WASP62b",
+   "offset_from_target_arcsec": 0.988747061587941,
+   "offset_sigma_boot": 1.3731515844481057,
+   "sigma_chi2_target": 35.49300739869795
+  }
+ ],
+ "n_inj": 600,
+ "inj_rec_frac": 0.3016666666666667
+}

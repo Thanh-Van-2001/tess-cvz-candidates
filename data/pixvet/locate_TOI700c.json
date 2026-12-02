@@ -1,0 +1,137 @@
+{
+ "name": "TOI700c",
+ "tic": 150428135,
+ "nsec": 32,
+ "best_dxi": -1.5,
+ "best_deta": 4.5,
+ "offset_from_target_arcsec": 1.209484909971,
+ "boot_sigma_xi": 0.871308000410274,
+ "boot_sigma_eta": 0.6302859179339676,
+ "offset_sigma_boot": 1.0867816508387005,
+ "dchi2_target": 3.7557059039025944,
+ "sigma_chi2_target": 1.429299826003326,
+ "depth_implied_if_on_target": 0.0017949882359902592,
+ "depth_lc": 0.002422,
+ "stars": [
+  {
+   "source_id": 150428135,
+   "g": 10.9102,
+   "sep_target": 0.0,
+   "dist_best": 1.209484909971,
+   "sigma_boot": 1.0867816508387005,
+   "dchi2": 3.7557059039025944,
+   "sigma_chi2": 1.429299826003326,
+   "is_target": true
+  },
+  {
+   "source_id": 736940566,
+   "g": 18.1912,
+   "sep_target": 14.3550571468313,
+   "dist_best": 15.439793720572835,
+   "sigma_boot": 17.492434521910923,
+   "dchi2": 247.14526768887617,
+   "sigma_chi2": 15.530610145510718,
+   "is_target": false
+  },
+  {
+   "source_id": 150428138,
+   "g": 17.0941,
+   "sep_target": 16.651458131626363,
+   "dist_best": 15.72554411253791,
+   "sigma_boot": 17.6299509287187,
+   "dchi2": 230.7933402861098,
+   "sigma_chi2": 14.99724073590859,
+   "is_target": false
+  },
+  {
+   "source_id": 736940558,
+   "g": 18.4986,
+   "sep_target": 22.03118167545044,
+   "dist_best": 23.17619173462533,
+   "sigma_boot": 27.19454220641323,
+   "dchi2": 333.6288618982461,
+   "sigma_chi2": 18.09364789604498,
+   "is_target": false
+  },
+  {
+   "source_id": 736940565,
+   "g": 17.8925,
+   "sep_target": 30.757189553335163,
+   "dist_best": 29.989509412074824,
+   "sigma_boot": 35.115269390176024,
+   "dchi2": 341.0865067284957,
+   "sigma_chi2": 18.29796204939516,
+   "is_target": false
+  },
+  {
+   "source_id": 150428133,
+   "g": 17.4482,
+   "sep_target": 31.05569367920242,
+   "dist_best": 30.528011407242033,
+   "sigma_boot": Infinity,
+   "dchi2": 342.5393095836653,
+   "sigma_chi2": 18.33750054958945,
+   "is_target": false
+  },
+  {
+   "source_id": 736940570,
+   "g": 18.4101,
+   "sep_target": 43.31269432360463,
+   "dist_best": 42.210699029733426,
+   "sigma_boot": Infinity,
+   "dchi2": 364.07589861170675,
+   "sigma_chi2": 18.913988479955748,
+   "is_target": false
+  },
+  {
+   "source_id": 736940735,
+   "g": 18.2417,
+   "sep_target": 49.43324727149962,
+   "dist_best": 48.28111510570333,
+   "sigma_boot": Infinity,
+   "dchi2": 374.0269570943857,
+   "sigma_chi2": 19.17453532414636,
+   "is_target": false
+  },
+  {
+   "source_id": 736940540,
+   "g": 18.2331,
+   "sep_target": 48.99781322050009,
+   "dist_best": 49.646689412276814,
+   "sigma_boot": Infinity,
+   "dchi2": 381.5436862788557,
+   "sigma_chi2": 19.36903344055289,
+   "is_target": false
+  },
+  {
+   "source_id": 736940710,
+   "g": 18.671,
+   "sep_target": 54.10002798446403,
+   "dist_best": 53.6016719090806,
+   "sigma_boot": Infinity,
+   "dchi2": 378.9973244030199,
+   "sigma_chi2": 19.30336372517893,
+   "is_target": false
+  },
+  {
+   "source_id": 150428129,
+   "g": 14.9113,
+   "sep_target": 61.90230271957832,
+   "dist_best": 61.64945166415911,
+   "sigma_boot": Infinity,
+   "dchi2": 378.07612331978146,
+   "sigma_chi2": 19.279551488910577,
+   "is_target": false
+  },
+  {
+   "source_id": 736940539,
+   "g": 18.6308,
+   "sep_target": 60.647852805553995,
+   "dist_best": 61.774022768049925,
+   "sigma_boot": Infinity,
+   "dchi2": 374.46137013099985,
+   "sigma_chi2": 19.18582931690892,
+   "is_target": false
+  }
+ ]
+}

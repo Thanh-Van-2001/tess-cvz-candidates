@@ -1,0 +1,12 @@
+stars with light curves processed                                                                    2400
+  stars searched (enough data)                                                                       2400
+  stars skipped (empty/short/error)                                                                  0
+BLS peaks with SDE>=9 rejected as single-event dominated (masked, search continued)                  4339
+signals with SDE>=9 and >=3 transits returned (<=3 per star)                                         4132
+1. SDE>=9.0 & SNR_red>=7.3                                                                           1944
+2. >=3 transits with data, no event >50% of SNR^2 (60% if <=4 events), >=60% events positive         1160
+   (systematic epochs: 0.25-d bins with excess events across stars = 9)                              
+3. not a systematic (period clustering, coincident events, 13.7/27.4/1 d, gap-dominated)             915
+4. odd/even<3sig, no secondary, Rp<2RJ, not V-shaped EB, duration<=1.6x max                          456
+5. depth stable across apertures, no centroid shift >4 sig                                           282
+6. not matching a TOI/CTOI/EB by TIC or by period within 3'                                          282

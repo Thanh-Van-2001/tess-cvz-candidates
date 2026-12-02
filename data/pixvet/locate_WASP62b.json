@@ -1,0 +1,137 @@
+{
+ "name": "WASP62b",
+ "tic": 149603524,
+ "nsec": 37,
+ "best_dxi": 0.0,
+ "best_deta": 1.5,
+ "offset_from_target_arcsec": 0.988747061587941,
+ "boot_sigma_xi": 0.8445646651880543,
+ "boot_sigma_eta": 0.4582575694955841,
+ "offset_sigma_boot": 1.554690763248685,
+ "dchi2_target": 1752.904334379542,
+ "sigma_chi2_target": Infinity,
+ "depth_implied_if_on_target": 0.012602930636735444,
+ "depth_lc": 0.0134,
+ "stars": [
+  {
+   "source_id": 149603524,
+   "g": 9.7109,
+   "sep_target": 0.0,
+   "dist_best": 0.988747061587941,
+   "sigma_boot": 1.554690763248685,
+   "dchi2": 1752.904334379542,
+   "sigma_chi2": Infinity,
+   "is_target": true
+  },
+  {
+   "source_id": 149603525,
+   "g": 15.0421,
+   "sep_target": 28.91001403340172,
+   "dist_best": 29.546413310182256,
+   "sigma_boot": Infinity,
+   "dchi2": 94550.89524051081,
+   "sigma_chi2": Infinity,
+   "is_target": false
+  },
+  {
+   "source_id": 149603518,
+   "g": 15.9622,
+   "sep_target": 33.23669277432237,
+   "dist_best": 32.50176136705443,
+   "sigma_boot": Infinity,
+   "dchi2": 95087.62123460954,
+   "sigma_chi2": Infinity,
+   "is_target": false
+  },
+  {
+   "source_id": 149603528,
+   "g": 15.9956,
+   "sep_target": 36.22847616826324,
+   "dist_best": 36.279373851278066,
+   "sigma_boot": Infinity,
+   "dchi2": 98265.28936302132,
+   "sigma_chi2": Infinity,
+   "is_target": false
+  },
+  {
+   "source_id": 149603517,
+   "g": 16.6574,
+   "sep_target": 36.88357305572182,
+   "dist_best": 36.663918212263276,
+   "sigma_boot": Infinity,
+   "dchi2": 94858.9169575824,
+   "sigma_chi2": Infinity,
+   "is_target": false
+  },
+  {
+   "source_id": 149603521,
+   "g": 17.0341,
+   "sep_target": 41.49213115968501,
+   "dist_best": 41.71757502558202,
+   "sigma_boot": Infinity,
+   "dchi2": 100610.6977637193,
+   "sigma_chi2": Infinity,
+   "is_target": false
+  },
+  {
+   "source_id": 149603533,
+   "g": 16.7119,
+   "sep_target": 46.85967859413244,
+   "dist_best": 47.84410411671239,
+   "sigma_boot": Infinity,
+   "dchi2": 102443.46932182828,
+   "sigma_chi2": Infinity,
+   "is_target": false
+  },
+  {
+   "source_id": 149603534,
+   "g": 16.93,
+   "sep_target": 47.93242135223152,
+   "dist_best": 48.81492999156157,
+   "sigma_boot": Infinity,
+   "dchi2": 102363.60645520591,
+   "sigma_chi2": Infinity,
+   "is_target": false
+  },
+  {
+   "source_id": 149603531,
+   "g": 15.4976,
+   "sep_target": 48.829290803114446,
+   "dist_best": 49.80925095032697,
+   "sigma_boot": Infinity,
+   "dchi2": 102600.9731879243,
+   "sigma_chi2": Infinity,
+   "is_target": false
+  },
+  {
+   "source_id": 149603530,
+   "g": 17.0651,
+   "sep_target": 59.517034042902324,
+   "dist_best": 60.25867749715274,
+   "sigma_boot": Infinity,
+   "dchi2": 102747.95022505967,
+   "sigma_chi2": Infinity,
+   "is_target": false
+  },
+  {
+   "source_id": 149603509,
+   "g": 17.5874,
+   "sep_target": 67.32586847823801,
+   "dist_best": 66.59325010206229,
+   "sigma_boot": Infinity,
+   "dchi2": NaN,
+   "sigma_chi2": 0.0,
+   "is_target": false
+  },
+  {
+   "source_id": 149603527,
+   "g": 17.1273,
+   "sep_target": 66.80908684928905,
+   "dist_best": 66.65626913724394,
+   "sigma_boot": Infinity,
+   "dchi2": NaN,
+   "sigma_chi2": 0.0,
+   "is_target": false
+  }
+ ]
+}
